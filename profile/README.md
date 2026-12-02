@@ -1,4 +1,4 @@
-<a href="https://fazo-terminal.pages.dev"><img src="https://github.com/fazo-terminal/.github/raw/main/profile/fazo.jpg" alt="Fazo — торговый терминал" width="100%"></a>
+<a href="https://fazo-terminal.pages.dev"><img src="https://github.com/fazo-terminal/.github/raw/main/profile/fazo-glow.jpg" alt="Fazo — торговый терминал" width="100%"></a>
 
 Бесплатный торговый терминал в стиле TradingView для Windows. Несколько графиков в одном окне, инструменты рисования и горячие клавиши как в TradingView, индикаторы и свои скрипты, стратегии, кластеры (footprint), симулятор рынка (Replay), тестер стратегий и ИИ-аналитик. Котировки и торговля через MetaTrader 5 / 4, cTrader, Binance и Bybit, а также котировки без брокера. Работает на вашем компьютере.
 
